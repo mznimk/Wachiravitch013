@@ -1,0 +1,16 @@
+body{
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+h1{
+ width: 550px;
+ height: 80px;
+ font-weight: bolder;
+ background-color: #00685a;  
+ color: rgb(250, 194, 41);  
+ align-content: center;
+ text-align: center;
+ margin: 0 auto;
+}
