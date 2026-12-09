@@ -14,3 +14,15 @@ h1{
  text-align: center;
  margin: 0 auto;
 }
+
+.con{
+    width: 100%;
+    text-align: center;
+    border: 1px solid black;
+}
+.con button{
+    width: 100px;
+    height: 40px;
+    align-content: center;
+    margin: 50px;
+}
